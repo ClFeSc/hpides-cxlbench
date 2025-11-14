@@ -10,7 +10,7 @@
 # ./scripts/run_log.sh saprap bw_expansion_parallel_saprap_SNC4 &&
 ./scripts/run_log.sh device_cost_saprap_SNC4 &&
 ./scripts/run_log.sh fp_tree_saprap_SNC4 &&
-# cd exp-saprap-rel-gcc-12/ &&
+# cd exp-saprap-rel-gcc-15/ &&
 # mkdir -p results-fs &&
 # numactl -N 0,1,2,3 -m 0,1,2,3 ./false-sharing &&
 # mv false-sharing.json ./results-fs/false-sharing-N0123-m0123.json &&

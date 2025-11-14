@@ -6,7 +6,7 @@ numactl -H | tee -a move_pages_debug.txt &&
 # ulimit -a | tee -a move_pages_debug.txt &&
 # mkdir -p build_move_pages &&
 # cd build_move_pages &&
-# cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_C_COMPILER=gcc-12 -DCMAKE_CXX_COMPILER=g++-12 &&
+# cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_C_COMPILER=gcc-15 -DCMAKE_CXX_COMPILER=g++-15 &&
 # make -j 20 check_move_pages &&
 # sudo setcap 'cap_sys_nice=eip' ./check_move_pages &&
 # ./check_move_pages 0 1 1024 | tee -a ../move_pages_debug.txt &&

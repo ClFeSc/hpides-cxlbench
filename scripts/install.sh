@@ -4,8 +4,8 @@ sudo apt update &&
 sudo apt install -y \
     cmake \
     dmidecode \
-    g++-12 \
-    gcc-12 \
+    g++-15 \
+    gcc-15 \
     gdb \
     git \
     hwloc \

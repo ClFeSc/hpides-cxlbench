@@ -4,7 +4,7 @@
 ./scripts/run_log.sh genoa ddr_bw_genoa_NPS4 &&
 # ./scripts/run_log.sh genoa ddr_lat_genoa_NPS4 &&
 # ./scripts/run_log.sh genoa cxl_lat_genoa_NPS4 &&
-# cd exp-genoa-rel-gcc-12/ &&
+# cd exp-genoa-rel-gcc-15/ &&
 # make -j false-sharing &&
 # mkdir -p results-fs &&
 # numactl -N 0,1,2,3 -m 0,1 ./false-sharing &&

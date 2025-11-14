@@ -24,7 +24,7 @@ fi
 # Get the absolute path here.
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 ROOT_DIR="$SCRIPT_DIR"/.. && pwd
-BUILD_DIR_NAME=exp-"$TAG"-rel-gcc-12
+BUILD_DIR_NAME=exp-"$TAG"-rel-gcc-15
 BUILD_DIR="$ROOT_DIR"/"$BUILD_DIR_NAME"
 
 echo "Workload: $2"
@@ -44,7 +44,7 @@ echo "Copying workload "$WORKLOAD" to the build dir's workload directory."
 ../scripts/reset_workload.sh "$WORKLOAD"
 
 echo "CMake setup..."
-CMAKE_CMD="cmake -S "$ROOT_DIR" -B "$BUILD_DIR" -DBUILD_TEST=ON -DCMAKE_C_COMPILER=gcc-12 -DCMAKE_CXX_COMPILER=g++-12 -DCMAKE_BUILD_TYPE="$BUILD_TYPE
+CMAKE_CMD="cmake -S "$ROOT_DIR" -B "$BUILD_DIR" -DBUILD_TEST=ON -DCMAKE_C_COMPILER=gcc-15 -DCMAKE_CXX_COMPILER=g++-15 -DCMAKE_BUILD_TYPE="$BUILD_TYPE
 BUILD_CMD="make -j mema-bench"
 echo "Using make instead"
 eval "$CMAKE_CMD"

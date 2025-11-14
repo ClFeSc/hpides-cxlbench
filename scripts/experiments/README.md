@@ -52,9 +52,9 @@ Create build directories in `enroot_mount` for each system.
 
 Example:
 ```
-exp-casclake-rel-gcc-12
-exp-icelake-rel-gcc-12
-exp-lagrange-rel-gcc-12
-exp-milan-rel-gcc-12
-exp-rome-rel-gcc-12
+exp-casclake-rel-gcc-15
+exp-icelake-rel-gcc-15
+exp-lagrange-rel-gcc-15
+exp-milan-rel-gcc-15
+exp-rome-rel-gcc-15
 ```
