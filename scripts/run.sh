@@ -44,7 +44,7 @@ echo "Copying workload "$WORKLOAD" to the build dir's workload directory."
 ../scripts/reset_workload.sh "$WORKLOAD"
 
 echo "CMake setup..."
-CMAKE_CMD="cmake -S "$ROOT_DIR" -B "$BUILD_DIR" -DBUILD_TEST=ON -DCMAKE_C_COMPILER=gcc-15 -DCMAKE_CXX_COMPILER=g++-15 -DCMAKE_BUILD_TYPE="$BUILD_TYPE
+CMAKE_CMD="cmake -S "$ROOT_DIR" -B "$BUILD_DIR" -DBUILD_TEST=ON -DCMAKE_C_COMPILER=gcc -DCMAKE_CXX_COMPILER=g++ -DCMAKE_BUILD_TYPE="$BUILD_TYPE
 BUILD_CMD="make -j mema-bench"
 echo "Using make instead"
 eval "$CMAKE_CMD"
